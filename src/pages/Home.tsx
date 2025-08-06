@@ -63,6 +63,12 @@ const Home = () => {
         loadPopularMovies();
     }, []);
 
+    useEffect(() => {
+        if (searchQuery === "") {
+            loadPopularMovies();
+        }
+    }, [searchQuery]);
+
     return (
         <div className="home">
             <form onSubmit={handleSearch} className="search-form">
