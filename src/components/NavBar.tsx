@@ -11,6 +11,9 @@ const NavBar = () => {
                 <Link to="/" className="nav-link">
                     Home
                 </Link>
+                <Link to="/home2" className="nav-link">
+                    Home 2
+                </Link>
                 <Link to="/favorites" className="nav-link">
                     Favorites
                 </Link>

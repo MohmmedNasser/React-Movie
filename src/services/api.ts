@@ -12,9 +12,3 @@ export const searchMovies = async (query: string) => {
     const data = await response.json();
     return data.results;
 }
-
-export const fetchMovies = async (query: string = "") => {
-    const response = await fetch(query ? `${BASE_URL}/search/movie?api_key=${API_KEY}&query=${encodeURIComponent(query)}` : `${BASE_URL}/movie/popular?api_key=${API_KEY}`)
-    const data = await response.json();
-    return data.results;
-}
